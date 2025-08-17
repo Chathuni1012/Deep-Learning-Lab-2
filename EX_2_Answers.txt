@@ -1,0 +1,8 @@
+1. When the number of hidden nodes increases from 1 to 5, the model’s accuracy improves significantly — starting around 67.5% for 1–2 nodes and reaching over 91% with 4–5 nodes. This happens because more hidden units allow the model to learn more complex decision boundaries.
+However, after a certain point (e.g., 20 or 50 nodes), the accuracy no longer improves and may slightly decrease. This suggests that adding too many hidden units does not always lead to better performance and might cause overfitting or unnecessary complexity.
+
+2. Low hidden nodes (1–2) → Model is underfitting due to insufficient capacity, so accuracy is low.
+
+   Moderate hidden nodes (3–5) → Model learns complex patterns more effectively, leading to the highest accuracy (~91%).
+
+   High hidden nodes (20–50) → No significant accuracy gain; slight drop for 50 nodes may be due to overfitting or noise fitting, as the model becomes more complex than needed for the dataset.
